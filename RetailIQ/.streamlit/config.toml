@@ -1,0 +1,8 @@
+[server]
+maxUploadSize = 200         # MB - keep in sync with MAX_UPLOAD_MB in retail_sales_app.py
+enableXsrfProtection = true
+[browser]
+gatherUsageStats = false
+[theme]
+base = "light"              # the in-app Dark/Light toggle layers on top of this base
+primaryColor = "#2E5BFF"

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Raw Kaggle data and customer data never go to Git
+data/raw/*
+!data/raw/.gitkeep
+*.csv.bak
+# Generated artifacts (version-specific; regenerate by training in the app)
+artifacts/models/*
+artifacts/reports/*
+artifacts/processed/*
+!artifacts/**/.gitkeep
+# Secrets / editor
+.streamlit/secrets.toml
+.env
+.vscode/
+.idea/

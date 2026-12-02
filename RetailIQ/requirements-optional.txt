@@ -1,0 +1,2 @@
+# Optional extra model for the ML Lab (the app works without it).
+lightgbm>=4.3,<4.7
